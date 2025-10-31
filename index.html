@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nykaa Clone - Beauty & Skincare Products</title>
+  <meta name="description" content="Shop premium beauty and skincare products online">
+  
+  <!-- ✅ Correct path since style.css is in the same folder -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">Nykaa Clone</div>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for products..." onkeyup="searchProducts()">
+      </div>
+      <div class="nav-icons">
+        <a href="cart.html" class="cart-btn">
+          🛒 Cart <span id="cartCount" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">✨ Beauty Redefined</span>
+        <h1>Discover Your<br><span class="gradient-text">Perfect Beauty</span></h1>
+        <p class="hero-text">Explore our curated collection of premium beauty products, from skincare essentials to makeup must-haves.</p>
+        <button class="btn-primary" onclick="scrollToProducts()">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="productsSection">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Products</h2>
+        <p>Handpicked favorites for your beauty routine</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be loaded by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="gradient-text">Nykaa Clone</h3>
+          <p>Your destination for premium beauty and skincare products.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li>Skincare</li>
+            <li>Makeup</li>
+            <li>Haircare</li>
+            <li>Fragrance</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li>Contact Us</li>
+            <li>FAQ</li>
+            <li>Shipping</li>
+            <li>Returns</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li>Our Story</li>
+            <li>Blog</li>
+            <li>Careers</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Nykaa Clone. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ Correct JS path (no js/ folder) -->
+  <script src="script.js"></script>
+</body>
+</html>
